@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D9E75"/>
+      <stop offset="100%" stop-color="#042C53"/>
+    </linearGradient>
+
+    <!-- Top light overlay -->
+    <linearGradient id="topLight" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Skin gradient -->
+    <linearGradient id="skinShade" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#F0B888"/>
+      <stop offset="100%" stop-color="#E09A6A"/>
+    </linearGradient>
+
+    <!-- Hair gradient -->
+    <linearGradient id="hairGrad" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#7D4A2E"/>
+      <stop offset="100%" stop-color="#6B3C24"/>
+    </linearGradient>
+
+    <!-- Blouse gradient -->
+    <linearGradient id="blouseGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#236B62"/>
+      <stop offset="100%" stop-color="#1D5D5A"/>
+    </linearGradient>
+
+    <!-- Rounded corners clip -->
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="300" height="400" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+
+    <!-- ===== BACKGROUND ===== -->
+    <rect x="0" y="0" width="300" height="400" fill="url(#bgGrad)"/>
+
+    <!-- ===== HAIR BEHIND SHOULDERS (drawn first for layering) ===== -->
+    <!-- Left hair strand behind shoulder -->
+    <path d="M75,160 Q68,200 62,250 Q58,290 65,330 Q68,340 72,340 Q78,335 80,300 Q84,250 88,200 Q90,170 85,155 Z" fill="#6B3C24"/>
+    <!-- Right hair strand behind shoulder -->
+    <path d="M225,160 Q232,200 238,250 Q242,290 235,330 Q232,340 228,340 Q222,335 220,300 Q216,250 212,200 Q210,170 215,155 Z" fill="#6B3C24"/>
+
+    <!-- ===== BODY / SHOULDERS / CLOTHING ===== -->
+
+    <!-- Blouse -->
+    <path d="M50,400 L50,320 Q50,282 90,272 L125,262 Q150,254 150,254 Q150,254 175,262 L210,272 Q250,282 250,320 L250,400 Z" fill="url(#blouseGrad)"/>
+
+    <!-- Neckline - rounded/scoop neck -->
+    <path d="M115,262 Q130,275 150,280 Q170,275 185,262" fill="#ECA87C" stroke="none"/>
+    <path d="M115,262 Q130,278 150,282 Q170,278 185,262" fill="none" stroke="#1A5248" stroke-width="1.5"/>
+
+    <!-- Blouse collar detail -->
+    <path d="M105,268 Q110,265 115,262" fill="none" stroke="#1A5248" stroke-width="1" stroke-opacity="0.5"/>
+    <path d="M195,268 Q190,265 185,262" fill="none" stroke="#1A5248" stroke-width="1" stroke-opacity="0.5"/>
+
+    <!-- ===== NECK ===== -->
+    <rect x="134" y="228" width="32" height="38" rx="4" fill="#ECA87C"/>
+    <!-- Neck shadow -->
+    <ellipse cx="150" cy="232" rx="15" ry="5" fill="#D9956A" fill-opacity="0.25"/>
+
+    <!-- ===== HEAD ===== -->
+
+    <!-- Head shape (softer, rounder jaw for female) -->
+    <path d="M80,165 Q80,220 115,248 Q135,262 150,264 Q165,262 185,248 Q220,220 220,165 L220,150 Q220,78 150,75 Q80,78 80,150 Z" fill="#ECA87C"/>
+
+    <!-- ===== EARS ===== -->
+    <ellipse cx="80" cy="168" rx="9" ry="14" fill="#ECA87C"/>
+    <ellipse cx="80" cy="168" rx="5" ry="8" fill="#D9956A" fill-opacity="0.25"/>
+    <ellipse cx="220" cy="168" rx="9" ry="14" fill="#ECA87C"/>
+    <ellipse cx="220" cy="168" rx="5" ry="8" fill="#D9956A" fill-opacity="0.25"/>
+
+    <!-- Earrings (amber dots) -->
+    <circle cx="80" cy="182" r="3.5" fill="#EF9F27"/>
+    <circle cx="80" cy="182" r="1.5" fill="#F5C460" fill-opacity="0.6"/>
+    <circle cx="220" cy="182" r="3.5" fill="#EF9F27"/>
+    <circle cx="220" cy="182" r="1.5" fill="#F5C460" fill-opacity="0.6"/>
+
+    <!-- ===== HAIR (shoulder-length, flowing, brown) ===== -->
+
+    <!-- Hair top/crown -->
+    <path d="M78,150 Q76,90 100,75 Q130,62 150,60 Q170,62 200,75 Q224,90 222,150" fill="url(#hairGrad)"/>
+
+    <!-- Hair volume top -->
+    <ellipse cx="150" cy="75" rx="72" ry="25" fill="#6B3C24"/>
+
+    <!-- Hair sides covering top of ears -->
+    <path d="M78,150 Q74,110 82,90 Q95,72 150,65 Q205,72 218,90 Q226,110 222,150 L218,155 Q216,105 150,85 Q84,105 82,155 Z" fill="url(#hairGrad)"/>
+
+    <!-- Left hair flowing down -->
+    <path d="M78,150 Q72,180 68,220 Q65,260 70,290 Q72,295 78,290 Q82,260 84,220 Q86,180 84,150 Z" fill="#6B3C24"/>
+
+    <!-- Right hair flowing down -->
+    <path d="M222,150 Q228,180 232,220 Q235,260 230,290 Q228,295 222,290 Q218,260 216,220 Q214,180 216,150 Z" fill="#6B3C24"/>
+
+    <!-- Hair part and highlight -->
+    <path d="M125,66 Q140,62 155,62" fill="none" stroke="#8B5638" stroke-width="1.5" stroke-opacity="0.4"/>
+    <path d="M110,80 Q130,68 150,65 Q170,68 190,80" fill="none" stroke="#7D4A2E" stroke-width="2" stroke-opacity="0.15"/>
+
+    <!-- Subtle hair highlights -->
+    <path d="M100,100 Q110,85 130,78" fill="none" stroke="#8B5A38" stroke-width="2" stroke-opacity="0.2"/>
+    <path d="M200,100 Q190,85 170,78" fill="none" stroke="#8B5A38" stroke-width="2" stroke-opacity="0.15"/>
+
+    <!-- ===== EYEBROWS (slightly arched, feminine) ===== -->
+    <path d="M106,137 Q116,130 136,133" fill="none" stroke="#5C3220" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M164,133 Q184,130 194,137" fill="none" stroke="#5C3220" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- ===== EYES (slightly larger for female) ===== -->
+
+    <!-- Left eye -->
+    <g transform="translate(121, 152)">
+      <!-- Eye white -->
+      <ellipse cx="0" cy="0" rx="15" ry="11" fill="#FFFFFF"/>
+      <!-- Iris -->
+      <circle cx="0" cy="0" r="7.5" fill="#3C2418"/>
+      <!-- Pupil -->
+      <circle cx="0" cy="0" r="3.8" fill="#0A0604"/>
+      <!-- Catchlight -->
+      <circle cx="3" cy="-3" r="2.5" fill="#FFFFFF" fill-opacity="0.9"/>
+      <circle cx="-2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.4"/>
+      <!-- Upper eyelid line -->
+      <path d="M-15,0 Q-8,-12 0,-12 Q8,-12 15,0" fill="none" stroke="#3C2418" stroke-width="1.8"/>
+      <!-- Eyelashes hint -->
+      <path d="M-14,-1 Q-12,-5 -10,-6" fill="none" stroke="#3C2418" stroke-width="1" stroke-linecap="round"/>
+      <path d="M14,-1 Q12,-5 10,-6" fill="none" stroke="#3C2418" stroke-width="1" stroke-linecap="round"/>
+      <!-- Lower eyelid hint -->
+      <path d="M-11,4 Q0,11 11,4" fill="none" stroke="#D9956A" stroke-width="0.7" stroke-opacity="0.4"/>
+    </g>
+
+    <!-- Right eye -->
+    <g transform="translate(179, 152)">
+      <!-- Eye white -->
+      <ellipse cx="0" cy="0" rx="15" ry="11" fill="#FFFFFF"/>
+      <!-- Iris -->
+      <circle cx="0" cy="0" r="7.5" fill="#3C2418"/>
+      <!-- Pupil -->
+      <circle cx="0" cy="0" r="3.8" fill="#0A0604"/>
+      <!-- Catchlight -->
+      <circle cx="3" cy="-3" r="2.5" fill="#FFFFFF" fill-opacity="0.9"/>
+      <circle cx="-2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.4"/>
+      <!-- Upper eyelid line -->
+      <path d="M-15,0 Q-8,-12 0,-12 Q8,-12 15,0" fill="none" stroke="#3C2418" stroke-width="1.8"/>
+      <!-- Eyelashes hint -->
+      <path d="M-14,-1 Q-12,-5 -10,-6" fill="none" stroke="#3C2418" stroke-width="1" stroke-linecap="round"/>
+      <path d="M14,-1 Q12,-5 10,-6" fill="none" stroke="#3C2418" stroke-width="1" stroke-linecap="round"/>
+      <!-- Lower eyelid hint -->
+      <path d="M-11,4 Q0,11 11,4" fill="none" stroke="#D9956A" stroke-width="0.7" stroke-opacity="0.4"/>
+    </g>
+
+    <!-- ===== NOSE ===== -->
+    <path d="M150,166 L147,191 Q149,195 150,196 Q151,195 153,191 Z" fill="#D9956A" fill-opacity="0.3"/>
+    <!-- Nose tip -->
+    <ellipse cx="150" cy="193" rx="4.5" ry="2.8" fill="#F0B888" fill-opacity="0.45"/>
+
+    <!-- ===== MOUTH (warm, confident smile) ===== -->
+    <path d="M132,214 Q140,224 150,225 Q160,224 168,214" fill="none" stroke="#C07050" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Upper lip shape -->
+    <path d="M136,213 Q143,209 150,210 Q157,209 164,213" fill="none" stroke="#C07050" stroke-width="1.2" stroke-opacity="0.5"/>
+    <!-- Lower lip hint -->
+    <path d="M138,218 Q150,228 162,218" fill="#C8806A" fill-opacity="0.15"/>
+
+    <!-- ===== CHEEK BLUSH ===== -->
+    <ellipse cx="106" cy="190" rx="17" ry="11" fill="#E8887A" fill-opacity="0.13"/>
+    <ellipse cx="194" cy="190" rx="17" ry="11" fill="#E8887A" fill-opacity="0.13"/>
+
+    <!-- ===== SHOULDER DETAILS ===== -->
+    <!-- Blouse fold lines -->
+    <path d="M90,272 Q75,290 58,315" fill="none" stroke="#16504A" stroke-width="1" stroke-opacity="0.3"/>
+    <path d="M210,272 Q225,290 242,315" fill="none" stroke="#16504A" stroke-width="1" stroke-opacity="0.3"/>
+
+    <!-- ===== TOP LIGHT OVERLAY ===== -->
+    <rect x="0" y="0" width="300" height="400" fill="url(#topLight)"/>
+
+  </g>
+</svg>

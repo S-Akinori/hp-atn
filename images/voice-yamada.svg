@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF9F27"/>
+      <stop offset="100%" stop-color="#1D9E75"/>
+    </linearGradient>
+
+    <!-- Top light overlay -->
+    <linearGradient id="topLight" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="40%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Hair gradient -->
+    <linearGradient id="hairGrad" x1="40%" y1="0%" x2="60%" y2="100%">
+      <stop offset="0%" stop-color="#2C1A0E"/>
+      <stop offset="100%" stop-color="#1F1208"/>
+    </linearGradient>
+
+    <!-- Shirt gradient -->
+    <linearGradient id="shirtGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#336B96"/>
+      <stop offset="100%" stop-color="#2A5C8A"/>
+    </linearGradient>
+
+    <!-- Rounded corners clip -->
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="300" height="400" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+
+    <!-- ===== BACKGROUND ===== -->
+    <rect x="0" y="0" width="300" height="400" fill="url(#bgGrad)"/>
+
+    <!-- ===== BODY / SHOULDERS / CLOTHING ===== -->
+
+    <!-- Casual shirt -->
+    <path d="M45,400 L45,318 Q45,280 85,270 L125,260 Q150,253 150,253 Q150,253 175,260 L215,270 Q255,280 255,318 L255,400 Z" fill="url(#shirtGrad)"/>
+
+    <!-- Shirt collar - open/casual style -->
+    <path d="M122,258 L128,252 L140,268 L148,275 L150,276" fill="#2A5C8A" stroke="#24507A" stroke-width="0.8"/>
+    <path d="M178,258 L172,252 L160,268 L152,275 L150,276" fill="#2A5C8A" stroke="#24507A" stroke-width="0.8"/>
+
+    <!-- Collar fold left -->
+    <path d="M122,258 L128,252 L134,260 L126,265 Z" fill="#3678A5"/>
+    <!-- Collar fold right -->
+    <path d="M178,258 L172,252 L166,260 L174,265 Z" fill="#3678A5"/>
+
+    <!-- Visible skin at open collar -->
+    <path d="M134,260 L150,282 L166,260 Q158,252 150,250 Q142,252 134,260 Z" fill="#ECA87C"/>
+
+    <!-- Shirt button hints -->
+    <circle cx="150" cy="300" r="2.5" fill="#24507A" fill-opacity="0.5"/>
+    <circle cx="150" cy="322" r="2.5" fill="#24507A" fill-opacity="0.5"/>
+    <circle cx="150" cy="344" r="2.5" fill="#24507A" fill-opacity="0.5"/>
+
+    <!-- Shirt fold lines -->
+    <path d="M120,280 Q110,310 105,350" fill="none" stroke="#245580" stroke-width="1" stroke-opacity="0.3"/>
+    <path d="M180,280 Q190,310 195,350" fill="none" stroke="#245580" stroke-width="1" stroke-opacity="0.3"/>
+
+    <!-- ===== NECK ===== -->
+    <rect x="134" y="226" width="32" height="36" rx="4" fill="#ECA87C"/>
+    <!-- Neck shadow -->
+    <ellipse cx="150" cy="230" rx="15" ry="5" fill="#D9956A" fill-opacity="0.25"/>
+
+    <!-- ===== HEAD ===== -->
+
+    <!-- Head shape (youthful, slightly rounder than Tanaka) -->
+    <path d="M82,168 Q82,218 114,244 Q134,258 150,260 Q166,258 186,244 Q218,218 218,168 L218,155 Q218,80 150,77 Q82,80 82,155 Z" fill="#ECA87C"/>
+
+    <!-- ===== EARS ===== -->
+    <ellipse cx="82" cy="170" rx="10" ry="15" fill="#ECA87C"/>
+    <ellipse cx="82" cy="170" rx="6" ry="9" fill="#D9956A" fill-opacity="0.25"/>
+    <ellipse cx="218" cy="170" rx="10" ry="15" fill="#ECA87C"/>
+    <ellipse cx="218" cy="170" rx="6" ry="9" fill="#D9956A" fill-opacity="0.25"/>
+
+    <!-- ===== HAIR (tousled, casual medium-length, dark) ===== -->
+
+    <!-- Hair base shape -->
+    <path d="M80,152 Q78,90 100,74 Q125,60 150,58 Q175,60 200,74 Q222,90 220,152" fill="url(#hairGrad)"/>
+
+    <!-- Hair volume - more tousled/textured than Tanaka -->
+    <ellipse cx="148" cy="72" rx="74" ry="26" fill="#1F1208"/>
+
+    <!-- Main hair mass -->
+    <path d="M80,152 Q76,108 84,88 Q98,68 150,62 Q202,68 216,88 Q224,108 220,152 L216,148 Q214,100 150,82 Q86,100 84,148 Z" fill="url(#hairGrad)"/>
+
+    <!-- Tousled strands on top (distinguishes from Tanaka) -->
+    <path d="M120,62 Q115,48 118,42 Q122,38 128,44 Q130,52 128,64" fill="#1F1208"/>
+    <path d="M155,58 Q158,42 162,38 Q166,36 168,42 Q168,50 164,60" fill="#1F1208"/>
+    <path d="M140,60 Q136,46 138,40 Q142,36 146,42 Q147,50 144,62" fill="#231610"/>
+    <path d="M178,64 Q182,50 186,46 Q190,44 190,50 Q188,58 184,66" fill="#1F1208"/>
+
+    <!-- Side hair - slightly longer/messier -->
+    <path d="M80,152 Q74,130 78,115 Q82,100 88,92" fill="none" stroke="#1F1208" stroke-width="8" stroke-linecap="round" stroke-opacity="0.8"/>
+    <path d="M220,152 Q226,130 222,115 Q218,100 212,92" fill="none" stroke="#1F1208" stroke-width="8" stroke-linecap="round" stroke-opacity="0.8"/>
+
+    <!-- Fringe / bangs (more casual than Tanaka) -->
+    <path d="M95,110 Q105,90 125,78 Q140,72 150,70 Q160,72 175,78 Q195,90 205,110" fill="none" stroke="#1F1208" stroke-width="3" stroke-opacity="0.2"/>
+
+    <!-- Hair texture strands -->
+    <path d="M108,80 Q118,72 135,66" fill="none" stroke="#2C1A0E" stroke-width="1.5" stroke-opacity="0.3"/>
+    <path d="M192,80 Q182,72 165,66" fill="none" stroke="#2C1A0E" stroke-width="1.5" stroke-opacity="0.3"/>
+
+    <!-- ===== EYEBROWS (youthful, slightly raised for energetic look) ===== -->
+    <path d="M106,136 Q117,129 137,132" fill="none" stroke="#1F1208" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M163,132 Q183,129 194,136" fill="none" stroke="#1F1208" stroke-width="2.8" stroke-linecap="round"/>
+
+    <!-- ===== EYES ===== -->
+
+    <!-- Left eye -->
+    <g transform="translate(122, 152)">
+      <!-- Eye white -->
+      <ellipse cx="0" cy="0" rx="14" ry="10" fill="#FFFFFF"/>
+      <!-- Iris -->
+      <circle cx="0" cy="0" r="7" fill="#2C1810"/>
+      <!-- Pupil -->
+      <circle cx="0" cy="0" r="3.5" fill="#0A0604"/>
+      <!-- Catchlight -->
+      <circle cx="3" cy="-3" r="2.2" fill="#FFFFFF" fill-opacity="0.9"/>
+      <circle cx="-2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.4"/>
+      <!-- Upper eyelid -->
+      <path d="M-14,0 Q-8,-11 0,-11 Q8,-11 14,0" fill="none" stroke="#1F1208" stroke-width="1.8"/>
+      <!-- Lower eyelid -->
+      <path d="M-10,4 Q0,10 10,4" fill="none" stroke="#D9956A" stroke-width="0.7" stroke-opacity="0.4"/>
+    </g>
+
+    <!-- Right eye -->
+    <g transform="translate(178, 152)">
+      <!-- Eye white -->
+      <ellipse cx="0" cy="0" rx="14" ry="10" fill="#FFFFFF"/>
+      <!-- Iris -->
+      <circle cx="0" cy="0" r="7" fill="#2C1810"/>
+      <!-- Pupil -->
+      <circle cx="0" cy="0" r="3.5" fill="#0A0604"/>
+      <!-- Catchlight -->
+      <circle cx="3" cy="-3" r="2.2" fill="#FFFFFF" fill-opacity="0.9"/>
+      <circle cx="-2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.4"/>
+      <!-- Upper eyelid -->
+      <path d="M-14,0 Q-8,-11 0,-11 Q8,-11 14,0" fill="none" stroke="#1F1208" stroke-width="1.8"/>
+      <!-- Lower eyelid -->
+      <path d="M-10,4 Q0,10 10,4" fill="none" stroke="#D9956A" stroke-width="0.7" stroke-opacity="0.4"/>
+    </g>
+
+    <!-- ===== NOSE ===== -->
+    <path d="M150,166 L147,190 Q149,194 150,195 Q151,194 153,190 Z" fill="#D9956A" fill-opacity="0.3"/>
+    <!-- Nose tip -->
+    <ellipse cx="150" cy="192" rx="4.5" ry="2.8" fill="#F0B888" fill-opacity="0.45"/>
+
+    <!-- ===== MOUTH (bigger, energetic smile with hint of teeth) ===== -->
+    <!-- Smile curve - wider than other portraits -->
+    <path d="M128,212 Q138,226 150,228 Q162,226 172,212" fill="none" stroke="#C07050" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Upper lip -->
+    <path d="M132,212 Q141,208 150,209 Q159,208 168,212" fill="none" stroke="#C07050" stroke-width="1.2" stroke-opacity="0.5"/>
+
+    <!-- Teeth hint (subtle white area) -->
+    <path d="M136,214 Q143,220 150,221 Q157,220 164,214 L164,216 Q157,222 150,223 Q143,222 136,216 Z" fill="#FFFFFF" fill-opacity="0.7"/>
+
+    <!-- Lower lip -->
+    <path d="M134,218 Q150,232 166,218" fill="#C8806A" fill-opacity="0.15"/>
+
+    <!-- ===== CHEEK BLUSH ===== -->
+    <ellipse cx="106" cy="192" rx="16" ry="11" fill="#E8887A" fill-opacity="0.14"/>
+    <ellipse cx="194" cy="192" rx="16" ry="11" fill="#E8887A" fill-opacity="0.14"/>
+
+    <!-- ===== SMILE LINES (subtle, youthful) ===== -->
+    <path d="M126,212 Q122,206 120,198" fill="none" stroke="#D9956A" stroke-width="0.8" stroke-opacity="0.2"/>
+    <path d="M174,212 Q178,206 180,198" fill="none" stroke="#D9956A" stroke-width="0.8" stroke-opacity="0.2"/>
+
+    <!-- ===== SHOULDER DETAILS ===== -->
+    <path d="M85,270 Q68,288 54,312" fill="none" stroke="#245580" stroke-width="1" stroke-opacity="0.3"/>
+    <path d="M215,270 Q232,288 246,312" fill="none" stroke="#245580" stroke-width="1" stroke-opacity="0.3"/>
+
+    <!-- ===== TOP LIGHT OVERLAY ===== -->
+    <rect x="0" y="0" width="300" height="400" fill="url(#topLight)"/>
+
+  </g>
+</svg>
